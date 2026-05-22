@@ -1,4 +1,4 @@
-## deluxe-sales-dashboard
+## Deluxe Sales Dashboard
 Dashboard Market Segmentation & Forecasting
 
 Analytical Dashboard of Deluxe company transaction data from 2019 to 2020, as well as market segmentation and prediction of costs and profits needed in 2021.
